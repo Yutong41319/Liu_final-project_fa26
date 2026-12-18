@@ -231,7 +231,7 @@ Clean SQL restoration was verified in an isolated database. Read-only model chec
 
 The Issue Review-to-Improvement walkthrough is complete through intermediate approval, with 12 task-history events and five stage submissions across two tasks. Owner-confirmed attachment retrieval matched the uploaded image. Limitations include simulated collection, no authentication, English-oriented text processing, weak clustering, manual browser refresh, no current administrator UI for source edits/deletion, and no measured before/after operational impact.
 
-The final folder and archive names are `Liu_final-project_fa26` and `Liu_final-project_fa26.zip`. The submission directory includes an English Word report, workflow and reference-architecture diagrams, selected owner-captured screenshots, and a requirements checklist. GitHub publication remains pending authenticated access and a confirmed repository; insert the actual published repository URL into the report before submission.
+The final folder and archive names are `Liu_final-project_fa26` and `Liu_final-project_fa26.zip`. The submission directory includes an English Word report, workflow and reference-architecture diagrams, selected owner-captured screenshots, and a requirements checklist. The public software repository is https://github.com/Yutong41319/Liu_final-project_fa26. Its root README covers Parts I–IV; this README documents the Part IV runtime.
 
 
 ## 11. December 18 submission checkpoint
