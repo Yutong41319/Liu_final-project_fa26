@@ -1,0 +1,30 @@
+{
+  "primary_visits": 6160,
+  "planned_visits": 7905,
+  "existing_batch_events_updated": 1400,
+  "new_visitors": 4760,
+  "whole_visit_comments": 42,
+  "date_range": [
+    "2026-11-14",
+    "2026-11-20"
+  ],
+  "queue_entry_hours": "09:00 through 19:59:59",
+  "latest_outcome": "21:00",
+  "source": "SIMULATED_FULLDAY_V2",
+  "synthetic": true,
+  "disclaimer": "Distributions and congestion examples are generator assumptions, not real park measurements.",
+  "new_whole_visit_feedback_added": 42,
+  "total_queue_visits": 7908,
+  "total_feedback_documents": 173,
+  "published_model_version": 7,
+  "manual_queue_visits_preserved": 3,
+  "validation": [
+    "Full deterministic plan matched existing dataset without additional inserts.",
+    "Every project has queue samples in all 11 entry hours on each planned date.",
+    "Prior park entry, admission validity, Express coverage/date/redemption and non-overlapping holder intervals validated.",
+    "Historical model/task/review evidence preserved during the transaction.",
+    "All 42 added whole-visit comments have guest, ticket, order and visit date, without attraction or queue-event attribution.",
+    "Latest model source hash matches current feedback.",
+    "Overview and Operations Analysis passed Streamlit rendering checks; live hourly chart visually inspected."
+  ]
+}

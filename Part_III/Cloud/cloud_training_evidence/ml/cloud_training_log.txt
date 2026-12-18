@@ -1,0 +1,23 @@
+Input records: 40
+Unique training texts: 30
+TF-IDF features: 266
+
+Candidate models:
+ k  silhouette_score   inertia  smallest_cluster
+ 2          0.008838 27.289355                 7
+ 3          0.014542 25.968836                 4
+ 4          0.015762 24.803433                 4
+ 5          0.018205 23.655409                 4
+ 6          0.017947 22.595123                 2
+
+Selected k: 5
+
+Cluster summary:
+ Cluster  UniqueTextCount                                                                                                  TopTerms                                                                         Example
+       0                8                             helped, express, time, saved, access, express access, express lane, explained     The express lane moved quickly and the staff explained the process clearly.
+       1                4 queue, express queue, afternoon waiting, waiting express, spent, spent afternoon, express, queue standing The express queue was longer than I expected, but the attraction was enjoyable.
+       2                4   entrance, signs, express entrance, convenient, easy experience, experience, experience convenient, easy           I had trouble finding the express entrance. Clearer signs would help.
+       3                5                    shorter, expected, unclear final, price unclear, final, final payment, screen, unclear                 The line moved steadily and our wait was shorter than expected.
+       4                9                                 pass, attractions, covered, express pass, employee, felt, express, unsure             The staff scanned my pass quickly and the entry process was smooth.
+
+Saved outputs to: /mnt/batch/tasks/shared/LS_root/mounts/clusters/orlando-p3-cpu/code/orlando_p3/ml/outputs

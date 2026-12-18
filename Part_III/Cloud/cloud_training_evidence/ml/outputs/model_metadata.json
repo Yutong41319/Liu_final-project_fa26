@@ -1,0 +1,19 @@
+{
+  "python": "3.10.0",
+  "scikit_learn": "1.5.1",
+  "pandas": "1.5.3",
+  "input_records": 40,
+  "unique_training_texts": 30,
+  "feature_count": 266,
+  "selected_k": 5,
+  "random_state": 42,
+  "n_init": 20,
+  "selection": "Highest silhouette score among k=2..6",
+  "limitations": [
+    "Small synthetic dataset; exploratory coursework demonstration.",
+    "Silhouette is an internal metric, not predictive accuracy.",
+    "Model selection and scoring use the same unique-text dataset.",
+    "Clusters require human interpretation and may mix topics.",
+    "Record counts do not represent real guest opinion prevalence."
+  ]
+}

@@ -1,0 +1,12 @@
+EXPLAIN SELECT VersionID,SnapshotJSON,ResultsJSON,MetricsJSON FROM FeedbackModelVersion ORDER BY VersionID DESC LIMIT 1
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	FeedbackModelVersion	None	index	None	PRIMARY	4	None	1	100.0	Backward index scan
+
+EXPLAIN SELECT * FROM QueueVisit ORDER BY JoinedAt
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	QueueVisit	None	ALL	None	None	None	None	7287	100.0	Using filesort
+
+EXPLAIN SELECT * FROM TaskStageSubmission WHERE TaskID='unused' ORDER BY SubmittedAt
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	TaskStageSubmission	None	ref	ix_TaskStageSubmission_TaskID	ix_TaskStageSubmission_TaskID	146	const	1	100.0	Using filesort
+

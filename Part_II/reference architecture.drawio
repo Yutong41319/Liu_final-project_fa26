@@ -1,0 +1,90 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="x_H4zqy4OgZpfrUhgOZz">
+    <mxGraphModel dx="977" dy="669" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;b&gt;Python Data Generation&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); text-align: center;&quot;&gt;Generate synthetic feedback TXT and metadata CSV&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="300" x="240" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Local MySQL Database&lt;/strong&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;16 relational tables, including GuestFeedback&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="290" x="240" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;strong&gt;Python CSV Export&lt;/strong&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;Export all 16 tables as CSV snapshots&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="290" x="240" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;strong&gt;Azure Blob Storage — orlando-datalake&lt;/strong&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;raw/feedback — 20 TXT files&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;structured — 16 CSV snapshots&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="290" x="240" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;strong&gt;SQL Validation Queries&lt;/strong&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;Admission checks, express redemption checks, and feedback metadata joins&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="290" x="240" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-48" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;code&gt;Import feedback metadata via SQL&lt;/code&gt;" vertex="1">
+          <mxGeometry height="40" width="260" x="420" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-49" edge="1" parent="1" source="CfI-h7J9yZkvSp0CLyHc-40" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="CfI-h7J9yZkvSp0CLyHc-43" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1538" as="geometry">
+            <Array as="points">
+              <mxPoint x="80" y="300" />
+            </Array>
+            <mxPoint x="310" y="100" as="sourcePoint" />
+            <mxPoint x="240" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-50" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;code&gt;Manually upload TXT to raw/feedback&lt;/code&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="80" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-54" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.547;exitY=1.012;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.549;entryY=0.047;entryDx=0;entryDy=0;entryPerimeter=0;" target="CfI-h7J9yZkvSp0CLyHc-41" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="399.9999999999999" y="140.00000000000003" as="sourcePoint" />
+            <mxPoint x="401.77999999999986" y="201.14000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-55" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.547;exitY=1.012;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.549;entryY=0.047;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400.9999999999999" y="260" as="sourcePoint" />
+            <mxPoint x="400" y="323" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-57" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;code&gt;Read table records&lt;/code&gt;" vertex="1">
+          <mxGeometry height="40" width="160" x="420" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-58" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.547;exitY=1.012;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.556;entryY=0.033;entryDx=0;entryDy=0;entryPerimeter=0;" target="CfI-h7J9yZkvSp0CLyHc-43" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400.9999999999999" y="376" as="sourcePoint" />
+            <mxPoint x="400" y="439" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-59" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;code&gt;Manually upload CSV to structured&lt;/code&gt;" vertex="1">
+          <mxGeometry height="40" width="270" x="420" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-61" edge="1" parent="1" source="CfI-h7J9yZkvSp0CLyHc-41" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.3267" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="280" />
+              <mxPoint x="880" y="440" />
+            </Array>
+            <mxPoint x="560" y="220" as="sourcePoint" />
+            <mxPoint x="530" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-62" parent="1" style="text;whiteSpace=wrap;html=1;" value="Query business records and feedback metadata" vertex="1">
+          <mxGeometry height="40" width="80" x="740" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-63" edge="1" parent="1" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.3267" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="440" />
+              <mxPoint x="880" y="465" />
+            </Array>
+            <mxPoint x="530" y="240" as="sourcePoint" />
+            <mxPoint x="540" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CfI-h7J9yZkvSp0CLyHc-64" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;code&gt;GuestFeedback.ContentURI references original text&lt;/code&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="530" y="440" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

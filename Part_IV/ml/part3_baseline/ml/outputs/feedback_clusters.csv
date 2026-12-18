@@ -1,0 +1,41 @@
+FeedbackID,Text,Source,RelativePath,Cluster
+F001,The express lane moved quickly and the staff explained the process clearly.,Part II synthetic,raw/feedback/F001.txt,0
+F002,"The express queue was longer than I expected, but the attraction was enjoyable.",Part II synthetic,raw/feedback/F002.txt,1
+F003,I had trouble finding the express entrance. Clearer signs would help.,Part II synthetic,raw/feedback/F003.txt,2
+F004,The staff scanned my pass quickly and the entry process was smooth.,Part II synthetic,raw/feedback/F004.txt,4
+F005,I was unsure which attractions my express pass covered.,Part II synthetic,raw/feedback/F005.txt,4
+F006,The express lane saved time and helped me enjoy more attractions.,Part II synthetic,raw/feedback/F006.txt,0
+F007,The queue area was crowded and it was difficult to hear the instructions.,Part II synthetic,raw/feedback/F007.txt,1
+F008,"The attraction was fun, but the express pass felt expensive for this visit.",Part II synthetic,raw/feedback/F008.txt,4
+F009,The staff helped me understand why I could only use express access once.,Part II synthetic,raw/feedback/F009.txt,0
+F010,The express entrance was easy to find and the experience was convenient.,Part II synthetic,raw/feedback/F010.txt,2
+F011,The express lane moved quickly and the staff explained the process clearly.,Part II synthetic,raw/feedback/F011.txt,0
+F012,"The express queue was longer than I expected, but the attraction was enjoyable.",Part II synthetic,raw/feedback/F012.txt,1
+F013,I had trouble finding the express entrance. Clearer signs would help.,Part II synthetic,raw/feedback/F013.txt,2
+F014,The staff scanned my pass quickly and the entry process was smooth.,Part II synthetic,raw/feedback/F014.txt,4
+F015,I was unsure which attractions my express pass covered.,Part II synthetic,raw/feedback/F015.txt,4
+F016,The express lane saved time and helped me enjoy more attractions.,Part II synthetic,raw/feedback/F016.txt,0
+F017,The queue area was crowded and it was difficult to hear the instructions.,Part II synthetic,raw/feedback/F017.txt,1
+F018,"The attraction was fun, but the express pass felt expensive for this visit.",Part II synthetic,raw/feedback/F018.txt,4
+F019,The staff helped me understand why I could only use express access once.,Part II synthetic,raw/feedback/F019.txt,0
+F020,The express entrance was easy to find and the experience was convenient.,Part II synthetic,raw/feedback/F020.txt,2
+F021,We spent most of the afternoon waiting in the express queue.,Part III synthetic extension,raw/feedback/F021.txt,1
+F022,The line moved steadily and our wait was shorter than expected.,Part III synthetic extension,raw/feedback/F022.txt,3
+F023,Several ride interruptions left the queue standing still.,Part III synthetic extension,raw/feedback/F023.txt,1
+F024,The posted waiting time was much shorter than the actual delay.,Part III synthetic extension,raw/feedback/F024.txt,3
+F025,Express access reduced our waiting time on a busy afternoon.,Part III synthetic extension,raw/feedback/F025.txt,0
+F026,The employee patiently answered my questions about using the pass.,Part III synthetic extension,raw/feedback/F026.txt,4
+F027,The attendant was friendly and helped our group stay together.,Part III synthetic extension,raw/feedback/F027.txt,0
+F028,Different staff members gave conflicting explanations of the rules.,Part III synthetic extension,raw/feedback/F028.txt,3
+F029,No employee was available when the pass scanner rejected my ticket.,Part III synthetic extension,raw/feedback/F029.txt,4
+F030,The team calmly explained the delay and helped frustrated visitors.,Part III synthetic extension,raw/feedback/F030.txt,0
+F031,We followed the signs but ended up at the regular entrance.,Part III synthetic extension,raw/feedback/F031.txt,2
+F032,A map showing the express entrances would make navigation easier.,Part III synthetic extension,raw/feedback/F032.txt,4
+F033,The entrance signs were readable and guided us to the right lane.,Part III synthetic extension,raw/feedback/F033.txt,2
+F034,The covered attractions were difficult to locate in the mobile app.,Part III synthetic extension,raw/feedback/F034.txt,4
+F035,Clear directions near the ride helped us find the express scanner.,Part III synthetic extension,raw/feedback/F035.txt,0
+F036,The additional charge seemed too high for the time we saved.,Part III synthetic extension,raw/feedback/F036.txt,0
+F037,We used the pass on several rides and felt it was worth the price.,Part III synthetic extension,raw/feedback/F037.txt,4
+F038,The price was unclear until the final payment screen.,Part III synthetic extension,raw/feedback/F038.txt,3
+F039,A cheaper option for only a few attractions would suit our family.,Part III synthetic extension,raw/feedback/F039.txt,4
+F040,"The pass cost more than expected, although the shorter queues were useful.",Part III synthetic extension,raw/feedback/F040.txt,3

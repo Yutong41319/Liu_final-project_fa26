@@ -1,0 +1,175 @@
+{
+  "Purpose": "Artificial file-metadata organization only; not evidence of actual development dates.",
+  "Timezone": "America/New_York",
+  "OriginalProjectUnchanged": true,
+  "Files": [
+    {
+      "File": "admin_workflow.py",
+      "OriginalMtimeNs": 1797568680249773773,
+      "OriginalAtimeNs": 1797570100521416912,
+      "OriginalModificationTime": "2026-12-17T23:38:00.249774-05:00",
+      "OrganizedModificationTime": "2026-12-17T14:07:11-05:00",
+      "SHA256": "9c02fedded39a8fc096e0086b4198a883f4ac0ecc43a518a07fe37fae8128358"
+    },
+    {
+      "File": "analytics_page.py",
+      "OriginalMtimeNs": 1797563025308043437,
+      "OriginalAtimeNs": 1797570100522488961,
+      "OriginalModificationTime": "2026-12-17T22:03:45.308043-05:00",
+      "OrganizedModificationTime": "2026-12-15T10:20:28-05:00",
+      "SHA256": "d88ae480ac6c0c4b7600bc1b4532979291efe910931ac3caecd596508a3cd450"
+    },
+    {
+      "File": "app.py",
+      "OriginalMtimeNs": 1797568680250094263,
+      "OriginalAtimeNs": 1797570100592655577,
+      "OriginalModificationTime": "2026-12-17T23:38:00.250094-05:00",
+      "OrganizedModificationTime": "2026-12-17T16:33:45-05:00",
+      "SHA256": "c8be368920488ec285614d34af3e6cfab1e61df88c0e8b60493a37f9ef0a2ce2"
+    },
+    {
+      "File": "app_before_queue.py",
+      "OriginalMtimeNs": 1797539693390857754,
+      "OriginalAtimeNs": 1797570100604629949,
+      "OriginalModificationTime": "2026-12-17T15:34:53.390858-05:00",
+      "OrganizedModificationTime": "2026-12-14T09:46:02-05:00",
+      "SHA256": "807fb7b0e5ba2c8d38bdb0d2ced204d65175d64fd561ee0b2940c73dd3bbc060"
+    },
+    {
+      "File": "diagnosis_page.py",
+      "OriginalMtimeNs": 1797564902909111885,
+      "OriginalAtimeNs": 1797570100606936668,
+      "OriginalModificationTime": "2026-12-17T22:35:02.909112-05:00",
+      "OrganizedModificationTime": "2026-12-16T15:59:19-05:00",
+      "SHA256": "4061d436aabe07b1154734183638a6e9bf410366802a0f5cdeb873bf448c7336"
+    },
+    {
+      "File": "feedback_context.py",
+      "OriginalMtimeNs": 1797564035211583181,
+      "OriginalAtimeNs": 1797570100483425904,
+      "OriginalModificationTime": "2026-12-17T22:20:35.211583-05:00",
+      "OrganizedModificationTime": "2026-12-15T14:12:36-05:00",
+      "SHA256": "4fa6e16eaa8ba4c56fbac72280fa396f8a3b0f836743df300a41603b3bc1d75e"
+    },
+    {
+      "File": "feedback_page.py",
+      "OriginalMtimeNs": 1797564035211155030,
+      "OriginalAtimeNs": 1797570101036838669,
+      "OriginalModificationTime": "2026-12-17T22:20:35.211155-05:00",
+      "OrganizedModificationTime": "2026-12-15T12:25:53-05:00",
+      "SHA256": "9f55dd321a99cba908a3fcb8ff6ecf21ad3a7b97c8c46a62b9ad9b9f5ba25603"
+    },
+    {
+      "File": "feedback_worker.py",
+      "OriginalMtimeNs": 1797564035211368606,
+      "OriginalAtimeNs": 1797570101039183637,
+      "OriginalModificationTime": "2026-12-17T22:20:35.211369-05:00",
+      "OrganizedModificationTime": "2026-12-15T16:38:10-05:00",
+      "SHA256": "3dbbc5642ec8b2a37aab008398df1dd8d2ffeb9f9150e531cb7907796ce3c8fd"
+    },
+    {
+      "File": "improvement_view.py",
+      "OriginalMtimeNs": 1797568680249699109,
+      "OriginalAtimeNs": 1797570100524583437,
+      "OriginalModificationTime": "2026-12-17T23:38:00.249699-05:00",
+      "OrganizedModificationTime": "2026-12-17T10:51:27-05:00",
+      "SHA256": "7c0d668243cb644ad4a811d4494610bcd41ffc3c4417afdff4e6b844db571a58"
+    },
+    {
+      "File": "insights_page.py",
+      "OriginalMtimeNs": 1797564035211774341,
+      "OriginalAtimeNs": 1797570100486476765,
+      "OriginalModificationTime": "2026-12-17T22:20:35.211774-05:00",
+      "OrganizedModificationTime": "2026-12-16T09:04:44-05:00",
+      "SHA256": "18f922bef741edf1b9daf4180558400d6eb03f9a8c585a85c69e0cc229e41c14"
+    },
+    {
+      "File": "install_diagnosis.py",
+      "OriginalMtimeNs": 1797564902849927130,
+      "OriginalAtimeNs": 1797570100582212699,
+      "OriginalModificationTime": "2026-12-17T22:35:02.849927-05:00",
+      "OrganizedModificationTime": "2026-12-16T18:17:01-05:00",
+      "SHA256": "080f0c9cfedb7eb2344147adf7babf8b916c200e552a270a55d05a2b711c6a3a"
+    },
+    {
+      "File": "install_operational_tasks.py",
+      "OriginalMtimeNs": 1797563023811438075,
+      "OriginalAtimeNs": 1797570101038636696,
+      "OriginalModificationTime": "2026-12-17T22:03:43.811438-05:00",
+      "OrganizedModificationTime": "2026-12-16T18:30:18-05:00",
+      "SHA256": "5d2904068ddd0827b20ff8a16fc152a0fe8beaabc66ac02aa42baaef152491fb"
+    },
+    {
+      "File": "install_visit_feedback.py",
+      "OriginalMtimeNs": 1797564033684801495,
+      "OriginalAtimeNs": 1797570102753483266,
+      "OriginalModificationTime": "2026-12-17T22:20:33.684802-05:00",
+      "OrganizedModificationTime": "2026-12-16T18:43:35-05:00",
+      "SHA256": "f90f2d66b7fc4547d0a138b058b79a3f5c936f5a01bd550bfd837125ef533f28"
+    },
+    {
+      "File": "operational_evidence.py",
+      "OriginalMtimeNs": 1797564902910998534,
+      "OriginalAtimeNs": 1797570100595525195,
+      "OriginalModificationTime": "2026-12-17T22:35:02.910999-05:00",
+      "OrganizedModificationTime": "2026-12-16T13:56:52-05:00",
+      "SHA256": "5791bff041904c3339402abfefde0769ff8a9d862e0bf485890e836df6deaa33"
+    },
+    {
+      "File": "queue_page.py",
+      "OriginalMtimeNs": 1797546986865120134,
+      "OriginalAtimeNs": 1797570100488247293,
+      "OriginalModificationTime": "2026-12-17T17:36:26.865120-05:00",
+      "OrganizedModificationTime": "2026-12-14T10:09:09-05:00",
+      "SHA256": "27ad43389fe58be79b1b2ebc0e3e684cb2cac09120066f274fda514119bef31f"
+    },
+    {
+      "File": "seed_diagnosis_examples.py",
+      "OriginalMtimeNs": 1797564902909206257,
+      "OriginalAtimeNs": 1797570101042312538,
+      "OriginalModificationTime": "2026-12-17T22:35:02.909206-05:00",
+      "OrganizedModificationTime": "2026-12-16T16:22:26-05:00",
+      "SHA256": "cb3ae23b69ef7b196cf1aae3701568d7b6a15034e92be8a55098f952905dd5db"
+    },
+    {
+      "File": "seed_queue_demo.py",
+      "OriginalMtimeNs": 1797559268588505720,
+      "OriginalAtimeNs": 1797570100592218383,
+      "OriginalModificationTime": "2026-12-17T21:01:08.588506-05:00",
+      "OrganizedModificationTime": "2026-12-14T12:35:43-05:00",
+      "SHA256": "d79bbe7555ec83373e2064b65b579ca4ac319f336c36e1b5fc83eeaa767aa021"
+    },
+    {
+      "File": "tasks_page.py",
+      "OriginalMtimeNs": 1797563025307849902,
+      "OriginalAtimeNs": 1797570100596016430,
+      "OriginalModificationTime": "2026-12-17T22:03:45.307850-05:00",
+      "OrganizedModificationTime": "2026-12-16T11:48:00-05:00",
+      "SHA256": "8ca37da4509d844ec289f5ddc6e8f39c87d18cbb9587bb2f51f31a2228c16709"
+    },
+    {
+      "File": "test_diagnosis.py",
+      "OriginalMtimeNs": 1797564902911317065,
+      "OriginalAtimeNs": 1797570100602775050,
+      "OriginalModificationTime": "2026-12-17T22:35:02.911317-05:00",
+      "OrganizedModificationTime": "2026-12-16T17:01:17-05:00",
+      "SHA256": "6bc0a68f74d41c57ba4350a306f8bb2e7015113cca7f888fb8984c87b7869f9c"
+    },
+    {
+      "File": "scripts/full_day_refresh/refresh_full_day_data.py",
+      "OriginalMtimeNs": 1797569264219839547,
+      "OriginalAtimeNs": 1797570102757752048,
+      "OriginalModificationTime": "2026-12-17T23:47:44.219840-05:00",
+      "OrganizedModificationTime": "2026-12-17T18:14:34-05:00",
+      "SHA256": "b1c5c3c79f1241a51621e3ed92a91af99bf406e60bb4e20a48d1e599b49e03de"
+    },
+    {
+      "File": "scripts/seed_validation_case.py",
+      "OriginalMtimeNs": 1797570267472074172,
+      "OriginalAtimeNs": 1797570268762002564,
+      "OriginalModificationTime": "2026-12-18T00:04:27.472074-05:00",
+      "OrganizedModificationTime": "2026-12-17T19:27:51-05:00",
+      "SHA256": "559658a6b4f96a00c0f49f32bc214668bfb916942b814d1a62bf4d916b3fb1cd"
+    }
+  ]
+}

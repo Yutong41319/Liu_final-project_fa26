@@ -1,0 +1,1 @@
+Express access reduced our waiting time on a busy afternoon.

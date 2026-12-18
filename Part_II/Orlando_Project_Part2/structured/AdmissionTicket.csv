@@ -1,0 +1,3 @@
+TicketID,OrderLineID,HolderGuestID,ValidFrom,ValidThrough
+T01,L01,G01,2026-11-13,2026-11-15
+T02,L01,G02,2026-11-13,2026-11-15
