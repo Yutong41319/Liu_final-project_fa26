@@ -1,114 +1,131 @@
 {
-  "verified_at": "2026-12-18T02:13:40.225099",
-  "database": "orlando_p4",
-  "tables": 26,
-  "table_checks": {
-    "AdmissionTicket": {
-      "rows": 6166,
-      "sha256": "365db4b7860f241106c07c64da0fed775352b68660dd323325870ebc91ecc9af"
+  "Status": "Passed",
+  "Tables": [
+    {
+      "Table": "AdmissionTicket",
+      "OriginalRows": 6166,
+      "RestoredRows": 6166
     },
-    "Attraction": {
-      "rows": 6,
-      "sha256": "024d5f9d59ca2b9edb7eb40db28af7ed0f3b24ab1be952e701141edb41156f10"
+    {
+      "Table": "Attraction",
+      "OriginalRows": 6,
+      "RestoredRows": 6
     },
-    "ExpressPass": {
-      "rows": 2465,
-      "sha256": "d40b78bd9e69f34bcdc525784b2d045fb8fc2c48aed89e1e8eb3294b1c0ba4cc"
+    {
+      "Table": "ExpressPass",
+      "OriginalRows": 2465,
+      "RestoredRows": 2465
     },
-    "ExpressPassType": {
-      "rows": 2,
-      "sha256": "81045fd08cf655951f6b363659733502ddf45e92a2ae30a932382f5d5874bbae"
+    {
+      "Table": "ExpressPassType",
+      "OriginalRows": 2,
+      "RestoredRows": 2
     },
-    "ExpressPassTypeAttraction": {
-      "rows": 4,
-      "sha256": "096520bb7d63cbba5f0ddb6d9bb208ff481e54e23cc4bb5666b65fbad21fb6e5"
+    {
+      "Table": "ExpressPassTypeAttraction",
+      "OriginalRows": 4,
+      "RestoredRows": 4
     },
-    "ExpressRedemption": {
-      "rows": 2466,
-      "sha256": "e52e25609ed8b4861ef008cdb702975852fce0ccd6a3abf2de57017047ae9904"
+    {
+      "Table": "ExpressRedemption",
+      "OriginalRows": 2466,
+      "RestoredRows": 2466
     },
-    "FeedbackContext": {
-      "rows": 131,
-      "sha256": "6a9d7ea7fe0bc021dcbdc5b4e9ea1af3bfae9d7fa9f8db38a7e683265b2367e5"
+    {
+      "Table": "FeedbackContext",
+      "OriginalRows": 131,
+      "RestoredRows": 131
     },
-    "FeedbackDocument": {
-      "rows": 173,
-      "sha256": "3572121e93a8075ab2202e98de60449b5368c99d815c113a64e37cfcb08c5731"
+    {
+      "Table": "FeedbackDocument",
+      "OriginalRows": 173,
+      "RestoredRows": 173
     },
-    "FeedbackModelVersion": {
-      "rows": 7,
-      "sha256": "5dace927e53616993b6912cd6bdc786d9b87131ebf308a664f9c7d95c0b2074f"
+    {
+      "Table": "FeedbackModelVersion",
+      "OriginalRows": 7,
+      "RestoredRows": 7
     },
-    "Guest": {
-      "rows": 6174,
-      "sha256": "dfdd2c2137d185a78a1372df34e4d34f80c0c1ca87f432202932d69111f94dbf"
+    {
+      "Table": "Guest",
+      "OriginalRows": 6174,
+      "RestoredRows": 6174
     },
-    "GuestFeedback": {
-      "rows": 20,
-      "sha256": "d6ff2954750f01431cabcc5aaf46e305b4a7886e775dd6b8a83cb4f7182a7ed9"
+    {
+      "Table": "GuestFeedback",
+      "OriginalRows": 20,
+      "RestoredRows": 20
     },
-    "ImprovementTask": {
-      "rows": 2,
-      "sha256": "e8dec54c4288ef27edb71dfd4e5c74950a9c758caa18c9af9da9614a095bf285"
+    {
+      "Table": "ImprovementTask",
+      "OriginalRows": 1,
+      "RestoredRows": 1
     },
-    "ImprovementTaskEvent": {
-      "rows": 12,
-      "sha256": "25d768ba480fe4e312aee83ff731453dfe178fd3b8b255f29e5378075f16eaf9"
+    {
+      "Table": "ImprovementTaskEvent",
+      "OriginalRows": 2,
+      "RestoredRows": 2
     },
-    "OperationalTaskEvidence": {
-      "rows": 1,
-      "sha256": "dfd265a739dc574562ec9515f063fa23ed9c4b0b2e48817502b65e31635f47df"
+    {
+      "Table": "OperationalTaskEvidence",
+      "OriginalRows": 0,
+      "RestoredRows": 0
     },
-    "OrderLine": {
-      "rows": 8630,
-      "sha256": "3c9d056fedc3be13272446ac7a33407e9316cd4a29263fd60f9c1530e11a4be6"
+    {
+      "Table": "OrderLine",
+      "OriginalRows": 8630,
+      "RestoredRows": 8630
     },
-    "Orders": {
-      "rows": 6166,
-      "sha256": "c0f41301d148c9025f41713daeb0647109eb5ad4b364b3238d46219194627fd8"
+    {
+      "Table": "Orders",
+      "OriginalRows": 6166,
+      "RestoredRows": 6166
     },
-    "Park": {
-      "rows": 2,
-      "sha256": "a38ddd81f0ee6e7182f60ccaa430346afd47c1a0183450f845fd801b54b407e3"
+    {
+      "Table": "Park",
+      "OriginalRows": 2,
+      "RestoredRows": 2
     },
-    "ParkEntry": {
-      "rows": 6170,
-      "sha256": "cfaa51e7c28b69b614c1d2cdf6ab51e300f02b76185839cd401059b0c93b147f"
+    {
+      "Table": "ParkEntry",
+      "OriginalRows": 6170,
+      "RestoredRows": 6170
     },
-    "Payment": {
-      "rows": 6166,
-      "sha256": "14d3275ffde977f081761a38991e7c3b34dafd09d79c366a0e27510fd09e8023"
+    {
+      "Table": "Payment",
+      "OriginalRows": 6166,
+      "RestoredRows": 6166
     },
-    "Product": {
-      "rows": 4,
-      "sha256": "304bfd408b559d311d7dc76d12f7bbee5789c34e9ee0a75fb5697b442d0392ca"
+    {
+      "Table": "Product",
+      "OriginalRows": 4,
+      "RestoredRows": 4
     },
-    "QueueVisit": {
-      "rows": 7912,
-      "sha256": "80e5eea594562fa9e52414f8dacb65112cc46a97823c1b42e0e528088f07e4b5"
+    {
+      "Table": "QueueVisit",
+      "OriginalRows": 7912,
+      "RestoredRows": 7912
     },
-    "ReviewIssue": {
-      "rows": 1,
-      "sha256": "1fa65566d51d555aafd151ba450a67e279028cc566e6f2eaf6aab2d7fe7adbd3"
+    {
+      "Table": "ReviewIssue",
+      "OriginalRows": 0,
+      "RestoredRows": 0
     },
-    "TaskReviewLink": {
-      "rows": 1,
-      "sha256": "7e880082447121beb6ef87befca5c0cb6bf62f648832013c4fcaac9fd05743cb"
+    {
+      "Table": "TaskReviewLink",
+      "OriginalRows": 0,
+      "RestoredRows": 0
     },
-    "TaskStageSubmission": {
-      "rows": 5,
-      "sha256": "8ad787a9e87eb3030c3dcc9b94d04f180de7b58cc58a6e3d38e42a6d944e1440"
+    {
+      "Table": "TicketType",
+      "OriginalRows": 2,
+      "RestoredRows": 2
     },
-    "TicketType": {
-      "rows": 2,
-      "sha256": "7961b48a8757d692f8dbf52647fbba8163da94a23c15b5ced2010cf0cf2abbdb"
-    },
-    "TicketTypePark": {
-      "rows": 3,
-      "sha256": "740a40cf9e771f5364fc9dc61f543ca3c86775d407622fec4ca7c9c2c76f5ec6"
+    {
+      "Table": "TicketTypePark",
+      "OriginalRows": 3,
+      "RestoredRows": 3
     }
-  },
-  "all_restored_rows_match": true,
-  "isolated_test_database_removed": true,
-  "dump_sha256": "7ded77d5fbc298b60022d4e1e209604b90cb8dd45cefb251069776fbbd7f0505"
+  ],
+  "AdditionalChecks": "Model binaries, version snapshots and task evidence matched byte-for-byte."
 }

@@ -1,11 +1,9 @@
+.DS_Store
 __pycache__/
 *.py[cod]
-.DS_Store
+.venv/
+venv/
 .env
 .env.*
-!.env.example
 .streamlit/secrets.toml
-*.bak
 ~$*
-backups/
-*.log

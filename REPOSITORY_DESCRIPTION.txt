@@ -1,1 +1,0 @@
-NYU Database Systems final project (Parts I–IV): MySQL ticketing, queue analytics, TF-IDF/K-means feedback clustering, and evidence-based improvement workflows with SQLAlchemy.

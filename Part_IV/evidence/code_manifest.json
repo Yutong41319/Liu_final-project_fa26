@@ -1,15 +1,122 @@
-{
-  "checked_at": "2026-12-18T02:14:45.552864",
-  "active_runtime_files": {
-    "app.py": "c8be368920488ec285614d34af3e6cfab1e61df88c0e8b60493a37f9ef0a2ce2",
-    "admin_workflow.py": "5b9e788fbf0aac611a61157823798eec2fca557606834f33fbf79a3f84e2956a",
-    "improvement_view.py": "7c0d668243cb644ad4a811d4494610bcd41ffc3c4417afdff4e6b844db571a58",
-    "feedback_worker.py": "3dbbc5642ec8b2a37aab008398df1dd8d2ffeb9f9150e531cb7907796ce3c8fd",
-    "feedback_page.py": "9f55dd321a99cba908a3fcb8ff6ecf21ad3a7b97c8c46a62b9ad9b9f5ba25603",
-    "feedback_context.py": "4fa6e16eaa8ba4c56fbac72280fa396f8a3b0f836743df300a41603b3bc1d75e",
-    "tasks_page.py": "c269d775c611aadd7d9fe46aa5d88d8b390c0b3d5d49171c5d4f6b372c5a4eff",
-    "operational_evidence.py": "5791bff041904c3339402abfefde0769ff8a9d862e0bf485890e836df6deaa33",
-    "task_progress.py": "d4b1a8dff5c71ef38bd2e16c6230923f75074e224dc6f55df9d204f6e1dca42d"
+[
+  {
+    "File": "admin_workflow.py",
+    "Role": "Active runtime",
+    "Status": "Syntax passed",
+    "SHA256": "9c02fedded39a8fc096e0086b4198a883f4ac0ecc43a518a07fe37fae8128358"
   },
-  "syntax_valid": true
-}
+  {
+    "File": "analytics_page.py",
+    "Role": "Historical helper / setup / test",
+    "Status": "Syntax passed",
+    "SHA256": "d88ae480ac6c0c4b7600bc1b4532979291efe910931ac3caecd596508a3cd450"
+  },
+  {
+    "File": "app.py",
+    "Role": "Active runtime",
+    "Status": "Syntax passed",
+    "SHA256": "c8be368920488ec285614d34af3e6cfab1e61df88c0e8b60493a37f9ef0a2ce2"
+  },
+  {
+    "File": "app_before_queue.py",
+    "Role": "Historical helper / setup / test",
+    "Status": "Syntax passed",
+    "SHA256": "807fb7b0e5ba2c8d38bdb0d2ced204d65175d64fd561ee0b2940c73dd3bbc060"
+  },
+  {
+    "File": "diagnosis_page.py",
+    "Role": "Historical helper / setup / test",
+    "Status": "Syntax passed",
+    "SHA256": "4061d436aabe07b1154734183638a6e9bf410366802a0f5cdeb873bf448c7336"
+  },
+  {
+    "File": "feedback_context.py",
+    "Role": "Active runtime",
+    "Status": "Syntax passed",
+    "SHA256": "4fa6e16eaa8ba4c56fbac72280fa396f8a3b0f836743df300a41603b3bc1d75e"
+  },
+  {
+    "File": "feedback_page.py",
+    "Role": "Active runtime",
+    "Status": "Syntax passed",
+    "SHA256": "9f55dd321a99cba908a3fcb8ff6ecf21ad3a7b97c8c46a62b9ad9b9f5ba25603"
+  },
+  {
+    "File": "feedback_worker.py",
+    "Role": "Active runtime",
+    "Status": "Syntax passed",
+    "SHA256": "3dbbc5642ec8b2a37aab008398df1dd8d2ffeb9f9150e531cb7907796ce3c8fd"
+  },
+  {
+    "File": "archive/legacy_sources/improvement_review.py.txt",
+    "Role": "Obsolete, not imported by current app",
+    "Status": "Archived pasted shell text at line 565; excluded from runnable files",
+    "SHA256": "9d3da8930b7268b44f6743cf47f443d5b6fedd97da3c8e489ae94694e39bf39a"
+  },
+  {
+    "File": "improvement_view.py",
+    "Role": "Active runtime",
+    "Status": "Syntax passed",
+    "SHA256": "7c0d668243cb644ad4a811d4494610bcd41ffc3c4417afdff4e6b844db571a58"
+  },
+  {
+    "File": "insights_page.py",
+    "Role": "Historical helper / setup / test",
+    "Status": "Syntax passed",
+    "SHA256": "18f922bef741edf1b9daf4180558400d6eb03f9a8c585a85c69e0cc229e41c14"
+  },
+  {
+    "File": "install_diagnosis.py",
+    "Role": "Historical helper / setup / test",
+    "Status": "Syntax passed",
+    "SHA256": "080f0c9cfedb7eb2344147adf7babf8b916c200e552a270a55d05a2b711c6a3a"
+  },
+  {
+    "File": "install_operational_tasks.py",
+    "Role": "Historical helper / setup / test",
+    "Status": "Syntax passed",
+    "SHA256": "5d2904068ddd0827b20ff8a16fc152a0fe8beaabc66ac02aa42baaef152491fb"
+  },
+  {
+    "File": "install_visit_feedback.py",
+    "Role": "Historical helper / setup / test",
+    "Status": "Syntax passed",
+    "SHA256": "f90f2d66b7fc4547d0a138b058b79a3f5c936f5a01bd550bfd837125ef533f28"
+  },
+  {
+    "File": "operational_evidence.py",
+    "Role": "Active runtime",
+    "Status": "Syntax passed",
+    "SHA256": "5791bff041904c3339402abfefde0769ff8a9d862e0bf485890e836df6deaa33"
+  },
+  {
+    "File": "queue_page.py",
+    "Role": "Historical helper / setup / test",
+    "Status": "Syntax passed",
+    "SHA256": "27ad43389fe58be79b1b2ebc0e3e684cb2cac09120066f274fda514119bef31f"
+  },
+  {
+    "File": "seed_diagnosis_examples.py",
+    "Role": "Historical helper / setup / test",
+    "Status": "Syntax passed",
+    "SHA256": "cb3ae23b69ef7b196cf1aae3701568d7b6a15034e92be8a55098f952905dd5db"
+  },
+  {
+    "File": "seed_queue_demo.py",
+    "Role": "Historical helper / setup / test",
+    "Status": "Syntax passed",
+    "SHA256": "d79bbe7555ec83373e2064b65b579ca4ac319f336c36e1b5fc83eeaa767aa021"
+  },
+  {
+    "File": "tasks_page.py",
+    "Role": "Active runtime",
+    "Status": "Syntax passed",
+    "SHA256": "8ca37da4509d844ec289f5ddc6e8f39c87d18cbb9587bb2f51f31a2228c16709"
+  },
+  {
+    "File": "test_diagnosis.py",
+    "Role": "Historical helper / setup / test",
+    "Status": "Syntax passed",
+    "SHA256": "6bc0a68f74d41c57ba4350a306f8bb2e7015113cca7f888fb8984c87b7869f9c"
+  }
+]
